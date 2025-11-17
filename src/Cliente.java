@@ -34,7 +34,7 @@ public class Cliente {
     public void setNumSocio(int numSocio) {
         this.numSocio = numSocio;
     }
-
+     //String
     @Override
     public String toString() {
         return "Cliente{" +
